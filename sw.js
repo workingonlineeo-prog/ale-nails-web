@@ -1,8 +1,9 @@
-const CACHE = "ale-nails-e73a7a51b5";
+const CACHE = "ale-nails-ios-install-1";
 const PRECACHE = [
   "./",
   "./assets/index-BdV4O6W0.css",
   "./assets/index-IkLj-DcJ.js",
+  "./ios-install.js",
   "./assets/lora-latin-600-normal-DyFzY74w.woff2",
   "./assets/lora-latin-700-normal-DB6CGeNd.woff2",
   "./assets/plus-jakarta-sans-latin-400-normal-DltAH6JV.woff2",
